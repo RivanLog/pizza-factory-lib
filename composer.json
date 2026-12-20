@@ -1,0 +1,27 @@
+{
+    "name": "rivan/pizza-factory-lib",
+    "description": "Factory Method pizza library",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Rivan\\PizzaFactoryLib\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Rivanlog",
+            "email": "logrivan@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^4.0",
+        "phpstan/phpstan": "^2.4"
+    },
+    "scripts": {
+        "phpstan": "phpstan analyse -l max src",
+        "phpcs": "phpcs --standard=PSR12 src"
+    }
+}
