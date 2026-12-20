@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Rivan\PizzaFactoryLib;
 
 
-class Pizza
+class pizza
 {
     /**
      * @param list<string> $toppings
