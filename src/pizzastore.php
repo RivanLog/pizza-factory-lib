@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Rivan\PizzaFactoryLib;
 
 
-abstract class pizzastore
+abstract class PizzaStore
 {
     public function orderPizza(string $type): Pizza
     {
